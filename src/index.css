@@ -1,0 +1,121 @@
+@font-face {
+    font-family: "SpaceGrotesk";
+    src: url("assets/fonts/SpaceGrotesk-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("assets/fonts/Inter_24pt-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "SpaeGrotesk", sans-serif !important;
+}
+
+body {
+    font-family: "Inter", sans-serif !important;
+}
+
+.a-black {
+    color: rgb(0,0,0);
+}
+
+.a-white {
+    color: rgb(255,255,255);
+}
+
+.a-grey {
+    color: rgb(200, 200, 200);
+}
+
+.a-grey-d {
+    color: rgb(55,55,55);
+}
+
+.a-blue {
+    color: rgb(0,0,255);
+}
+
+.a-link {
+    text-decoration: none;
+    color: rgb(255,255,255);
+    transition: color 0.2s ease;
+}
+
+.a-link:hover {
+    color: rgb(0,0,255);
+}
+
+.a-link-b {
+    text-decoration: none;
+    color: rgb(0,0,0);
+    transition: color 0.2s ease;
+}
+
+.a-link-b:hover {
+    color: rgb(0,0,255);
+}
+
+.a-link-inv {
+    text-decoration: none;
+    color: rgb(0,0,255);
+    transition: color 0.2s ease;
+}
+
+.a-link-inv:hover {
+    color: rgb(55,55,55);;
+}
+
+.a-btn {
+    padding: 7px;
+    background-color: rgb(0,0,255);
+    border: 2px solid rgb(0,0,255);
+    color: rgb(255,255,255);
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.a-btn:hover {
+    background-color: transparent;
+    color: rgb(0,0,255);
+}
+
+.img-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid rgb(55,55,55);
+    transition: border-color 0.3s ease;
+}
+
+.img-container:hover {
+    border-color: rgb(0,0,255);
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.a-tag {
+    padding: 5px;
+    background-color: rgb(55,55,55);
+    color: white;
+    border-radius: 15px;
+}
+
+.b-box {
+    width: 100%;
+    background-color: rgb(20,20,20);
+    border-radius: 10px;
+    border: 2px solid rgb(200, 200, 200);
+    transition: border-color 0.3s ease;
+}
+
+.b-box:hover {
+    border-color: rgb(0,0,255);
+}
