@@ -298,7 +298,7 @@ function App() {
                   <hr className="my-3 a-white" />
                   <div className="d-flex justify-content-between align-items-center">
                     <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-suitcase-lg"></i></span> Fiverr</h5>
-                    <a href="https://www.fiverr.com/s/7jXY3Da" className="a-link mb-0" target="_blank" rel="noopener noreferrer">Hire me <i className="bi bi-arrow-up-right"></i></a>
+                    <a href="https://www.fiverr.com/ai_scuti?public_mode=true" className="a-link mb-0" target="_blank" rel="noopener noreferrer">Hire me <i className="bi bi-arrow-up-right"></i></a>
                   </div>
                   <hr className="my-3 a-white" />
                   <div className="d-flex justify-content-between align-items-center">
