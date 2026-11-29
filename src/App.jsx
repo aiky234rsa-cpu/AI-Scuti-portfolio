@@ -31,7 +31,7 @@ function App() {
                 </SlideLeft>
                 <TypeWriter text="I build modern, responsive and interactive websites with a focus on frontend development and functional backend solutions." as="p" className="a-grey" />
                 <SlideUp>
-                  <button className="w-100 a-btn mb-2">EXPLORE MY WORK <i className="bi bi-arrow-up-right"></i></button>
+                  <a href="#work"><button className="w-100 a-btn mb-2">EXPLORE MY WORK <i className="bi bi-arrow-up-right"></i></button></a>
                   <a href="#contact" className="a-link">LET'S WORK TOGETHER <i className="bi bi-arrow-right"></i></a>
                 </SlideUp>
               </div>
