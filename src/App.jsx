@@ -126,7 +126,7 @@ function App() {
               </div>
               <div className="d-flex justify-content-between">
                 <SlideLeft>
-                  <a href="#" className="a-link-inv" target="_blank" rel="noopener noreferrer">PREVIEW <i className="bi bi-arrow-up-right"></i></a>
+                  <a href="https://drive.google.com/file/d/1Vj6y6sqqy6dlRTfOgym88dL2UbWuXiTH/view?usp=sharing" className="a-link-inv" target="_blank" rel="noopener noreferrer">PREVIEW <i className="bi bi-arrow-up-right"></i></a>
                 </SlideLeft>
                 <SlideRight>
                   <a href="https://github.com/aiky234rsa-cpu/VOIDMerch.git" className="a-link-b" target="_blank" rel="noopener noreferrer">GitHub <i className="bi bi-arrow-up-right"></i></a>
@@ -153,7 +153,7 @@ function App() {
               </div>
               <div className="d-flex justify-content-between">
                 <SlideLeft>
-                  <a href="#" className="a-link-inv" target="_blank" rel="noopener noreferrer">PREVIEW <i className="bi bi-arrow-up-right"></i></a>
+                  <a href="https://drive.google.com/file/d/1smQ6I-9lURQEKUt9olR5pLQ7b4MWRdkD/view?usp=sharing" className="a-link-inv" target="_blank" rel="noopener noreferrer">PREVIEW <i className="bi bi-arrow-up-right"></i></a>
                 </SlideLeft>
                 <SlideRight>
                   <a href="https://github.com/aiky234rsa-cpu/VOIDMerch.git" className="a-link-b" target="_blank" rel="noopener noreferrer">GitHub <i className="bi bi-arrow-up-right"></i></a>
