@@ -276,36 +276,38 @@ function App() {
                 <SlideUp>
                   <h1 className="a-white">Have a <span className="a-blue">project</span> in mind? Let's <span className="a-blue">build</span> it.</h1>
                 </SlideUp>
-                <TypeWriter text="Whether you need a business website, an e-commerce platform or a custom web experience, I'd love to hear about your idea." as="p" className="a-grey"/>
+                <TypeWriter text="Whether you need a business website, an e-commerce platform or a custom web experience, I'd love to hear about your idea." as="p" className="a-grey" />
                 <SlideLeft>
                   <h6 className="a-white">Contact:</h6>
                 </SlideLeft>
-                <div className="b-box p-3">
-                  <div className="d-flex justify-content-between align-items-center">
-                    <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-envelope"></i></span> Email</h5>
-                    <p className="a-white mb-0">aiscuti@outlook.com</p>
+                <SlideUp>
+                  <div className="b-box p-3">
+                    <div className="d-flex justify-content-between align-items-center">
+                      <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-envelope"></i></span> Email</h5>
+                      <p className="a-white mb-0">aiscuti@outlook.com</p>
+                    </div>
+                    <hr className="my-3 a-white" />
+                    <div className="d-flex justify-content-between align-items-center">
+                      <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-github"></i></span> GitHub</h5>
+                      <a href="https://github.com/aiky234rsa-cpu" className="a-link mb-0" target="_blank" rel="noopener noreferrer">Profile <i className="bi bi-arrow-up-right"></i></a>
+                    </div>
+                    <hr className="my-3 a-white" />
+                    <div className="d-flex justify-content-between align-items-center">
+                      <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-discord"></i></span> Discord</h5>
+                      <p className="a-white mb-0">aiky12rsa</p>
+                    </div>
+                    <hr className="my-3 a-white" />
+                    <div className="d-flex justify-content-between align-items-center">
+                      <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-suitcase-lg"></i></span> Fiverr</h5>
+                      <a href="https://www.fiverr.com/ai_scuti?public_mode=true" className="a-link mb-0" target="_blank" rel="noopener noreferrer">Hire me <i className="bi bi-arrow-up-right"></i></a>
+                    </div>
+                    <hr className="my-3 a-white" />
+                    <div className="d-flex justify-content-between align-items-center">
+                      <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-linkedin"></i></span> LinkedIn</h5>
+                      <a href="https://www.linkedin.com/in/aiky-avisoa-rasoamanana-022b71452" className="a-link mb-0" target="_blank" rel="noopener noreferrer">See profile <i className="bi bi-arrow-up-right"></i></a>
+                    </div>
                   </div>
-                  <hr className="my-3 a-white" />
-                  <div className="d-flex justify-content-between align-items-center">
-                    <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-github"></i></span> GitHub</h5>
-                    <a href="https://github.com/aiky234rsa-cpu" className="a-link mb-0" target="_blank" rel="noopener noreferrer">Profile <i className="bi bi-arrow-up-right"></i></a>
-                  </div>
-                  <hr className="my-3 a-white" />
-                  <div className="d-flex justify-content-between align-items-center">
-                    <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-discord"></i></span> Discord</h5>
-                    <p className="a-white mb-0">aiky12rsa</p>
-                  </div>
-                  <hr className="my-3 a-white" />
-                  <div className="d-flex justify-content-between align-items-center">
-                    <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-suitcase-lg"></i></span> Fiverr</h5>
-                    <a href="https://www.fiverr.com/ai_scuti?public_mode=true" className="a-link mb-0" target="_blank" rel="noopener noreferrer">Hire me <i className="bi bi-arrow-up-right"></i></a>
-                  </div>
-                  <hr className="my-3 a-white" />
-                  <div className="d-flex justify-content-between align-items-center">
-                    <h5 className="a-white mb-0"><span className="a-blue"><i className="bi bi-linkedin"></i></span> LinkedIn</h5>
-                    <a href="https://www.linkedin.com/in/aiky-avisoa-rasoamanana-022b71452" className="a-link mb-0" target="_blank" rel="noopener noreferrer">See profile <i className="bi bi-arrow-up-right"></i></a>
-                  </div>
-                </div>
+                </SlideUp>
               </div>
               <div className="col-md-6">
                 <ModelViewer url="/contact.glb" w="100%" h="100%" />
@@ -314,7 +316,7 @@ function App() {
           </div>
         </section>
       </main>
-      <Footer/>
+      <Footer />
     </>
   )
 }
